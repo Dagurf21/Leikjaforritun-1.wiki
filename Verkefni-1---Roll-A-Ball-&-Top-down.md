@@ -1,5 +1,6 @@
 # Verkefni 1 
 ### [Roll A Ball Leikur](https://youtu.be/m4rJu88N2ck) <== Myndband
+### Top Down Leikur <== Myndband
 
 1. **Scene View** - Scene View í Unity er notap til að "stagea" eða setja upp leikinn, þar getur maður einnig séð hvernig leikurinn mun líta út án þess að starta leiknum í hvert skipti.
 1. **Game View** - Game View er notað til að testa/prófa leikinn í hvert skipti, þæiglegt því annars þyrfti maður að compilea/Builda leikinn í hvert skipti.
