@@ -1,1 +1,1 @@
-bla
+[Kóði fyrir verkefni 2](https://github.com/Dagurf21/Leikjaforritun-1/tree/main/Verkefni%202)
