@@ -1,7 +1,7 @@
 # Verkefni 1 
 ### [Roll A Ball Leikur](https://youtu.be/m4rJu88N2ck) <== Myndband
 ### [Top Down Leikur](https://youtu.be/O04K6HM2pww) <== Myndband
-
+### [Kóði fyrir seinni leikinn](https://github.com/Dagurf21/Leikjaforritun-1/tree/main/Verkefni%201)
 ***
 
 1. **Scene View** - Scene View í Unity er notap til að "stagea" eða setja upp leikinn, þar getur maður einnig séð hvernig leikurinn mun líta út án þess að starta leiknum í hvert skipti.
