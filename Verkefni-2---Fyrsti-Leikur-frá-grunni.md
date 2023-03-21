@@ -1,5 +1,6 @@
 ### [Allar C# skrár](https://github.com/Dagurf21/Leikjaforritun-1/tree/main/Verkefni%202)
-### [Myndband af leiknum](blalba.is)
+### [Myndband af leiknum](https://youtu.be/kTyi_ey5TIc)
+### [Release af leik](https://github.com/Dagurf21/Leikjaforritun-1/releases/tag/Leikur)
 # Coin Quest - leikur
 ### Leikurinn byggir á því að þú reynir að ná í 7 peninga í hverju borði. 
 1. Fyrsta borðið er frekar einfalt þar sem þú þarft bara að hoppa á milli "Platforma" og ná í peningana,
