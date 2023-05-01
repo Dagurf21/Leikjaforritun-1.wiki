@@ -1,4 +1,4 @@
-### [Allar C# skrár](https://github.com/Dagurf21/Leikjaforritun-1/tree/main/Verkefni%202)
+### [Allar C# skrár](https://github.com/Dagurf21/Leikjaforritun-1/tree/main/Verkefni%203/skriptur)
 ### [Myndband af leiknum](https://youtu.be/kTyi_ey5TIc)
 ### [Release af leik](https://github.com/Dagurf21/Leikjaforritun-1/releases/tag/Leikur)
 # FPS - leikur
